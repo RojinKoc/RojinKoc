@@ -33,16 +33,6 @@ My goal is to leverage my skills in **AI, ML, and data-driven decision-making** 
 
 ---
 
-## 🏅 Certifications
-- **Machine Learning Series (101–301)** *(2025)*  
-- **Oracle Database Design & SQL Programming** *(2025)*  
-- **Python Programming Series (101–401)** *(2024)*  
-- **SQL Database & Relational Querying** *(2025)*  
-- **Introduction to Artificial Intelligence** *(2025)*  
-- **Future Role Model Women in Tech Program** *(2025)*
-
----
-
 ## 📬 Contact Me
 - **Email:** rojinin.koc@gmail.com  
 - **LinkedIn:** [linkedin.com/in/rojinkoc](https://linkedin.com/in/rojinkoc)  
