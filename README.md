@@ -1,15 +1,20 @@
 # 👋 Hi, I'm Rojin Koç  
 
-🎓 **Computer Engineering Student** | 📍 Turkey  
-🚀 Passionate about **Data Science, Artificial Intelligence, and Machine Learning**  
-📌 Currently building machine learning models, interactive dashboards, and data-driven applications.
+🎓 **Computer Engineering Graduate** | 📍 Istanbul, Turkey  
+🚀 Passionate about **Data Science, End-to-End Deep Learning, and Business Intelligence**  
+📌 Building machine learning models, interactive dashboards, and data-driven applications.
 
 ---
 
 ## 🔹 About Me
-I'm a final-year Computer Engineering student with hands-on experience in **Python, SQL, and data analysis**.  
-I've developed small machine learning projects, built interactive dashboards, and optimized web applications.  
-My goal is to leverage my skills in **AI, ML, and data-driven decision-making** to contribute to impactful projects and research.
+I am a recent Computer Engineering graduate with hands-on experience in **Python, SQL, and data analysis**.  
+I specialize in developing end-to-end machine learning models and transforming complex data into actionable insights through Business Intelligence processes. My goal is to leverage my skills in **AI, ML, and data-driven decision-making** to contribute to impactful technical projects and research.
+
+---
+
+## 🔭 Featured Work & Experience
+* **AI-Based Decision Support System:** Developed a comprehensive capstone project utilizing end-to-end deep learning (ResNet50) for orthodontic analysis, complete with a Streamlit web interface. 
+* **Business Intelligence & Data Engineering:** Experienced in designing ETL processes, managing database views, and creating interactive Power BI dashboards to drive business insights.
 
 ---
 
@@ -17,13 +22,11 @@ My goal is to leverage my skills in **AI, ML, and data-driven decision-making** 
 
 | **Category**                | **Tools & Technologies** |
 |---------------------------|----------------------------|
-| **Programming**           | Python, SQL, JavaScript, C# |
-| **Machine Learning**      | Scikit-learn, TensorFlow, Pandas, NumPy |
-| **Data Visualization**    | Matplotlib, Seaborn, Plotly, Power BI, Tableau |
-| **Databases**            | MySQL, Oracle, SQLite |
-| **Web Development**      | React.js, HTML, CSS, Shopify (Liquid) |
-| **Version Control**      | Git, GitHub, Agile/Scrum |
-| **Tools**               | Jupyter Notebook, MS Office |
+| **Programming**           | Python, SQL (T-SQL, MySQL, Oracle, SQLite), JavaScript, C# |
+| **Machine Learning & AI** | TensorFlow, Scikit-learn, Pandas, NumPy, ResNet50 |
+| **Data & BI**             | Power BI, Tableau, Excel, Matplotlib, Seaborn, Plotly |
+| **Web & App Dev**         | Streamlit, React.js, HTML, CSS, Shopify (Liquid) |
+| **Tools & Version Control**| Git, GitHub, Jupyter Notebook, Agile/Scrum |
 
 ---
 
@@ -33,11 +36,11 @@ My goal is to leverage my skills in **AI, ML, and data-driven decision-making** 
 
 ---
 
-## 📬 Contact Me
+## 📬 Let's Connect!
 - **Email:** rojinin.koc@gmail.com  
 - **LinkedIn:** [linkedin.com/in/rojinkoc](https://linkedin.com/in/rojinkoc)  
 - **GitHub:** [github.com/RojinKoc](https://github.com/RojinKoc)
 
 ---
 
-💡 *Open to internships, research collaborations, and projects in AI, ML, and Data Science.*
+💡 *Always open to exciting opportunities, research collaborations, and projects in AI, ML, and Data Science.*
