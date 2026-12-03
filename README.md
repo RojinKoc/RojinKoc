@@ -1,46 +1,49 @@
-# 👋 Hi, I'm Rojin Koç  
+# Hi, I'm Rojin Koç 👋
 
-🎓 **Computer Engineering Graduate** | 📍 Istanbul, Turkey  
-🚀 Passionate about **Data Science, End-to-End Deep Learning, and Business Intelligence**  
-📌 Building machine learning models, interactive dashboards, and data-driven applications.
+**Computer Engineer · Data Science & Machine Learning · Istanbul, Türkiye**
 
----
+I build end-to-end machine learning projects, from raw data and model training to an app people can actually use. I recently graduated in Computer Engineering (Karabük University, 2026). For my senior project, I built a deep learning decision support system for orthodontics.
 
-## 🔹 About Me
-I am a recent Computer Engineering graduate with hands-on experience in **Python, SQL, and data analysis**.  
-I specialize in developing end-to-end machine learning models and transforming complex data into actionable insights through Business Intelligence processes. My goal is to leverage my skills in **AI, ML, and data-driven decision-making** to contribute to impactful technical projects and research.
+I also have hands-on business intelligence experience: designing ETL processes, managing database views and building interactive Power BI dashboards.
 
----
+🔍 **Open to Data Science, Machine Learning and BI roles**
 
-## 🔭 Featured Work & Experience
-* **AI-Based Decision Support System:** Developed a comprehensive capstone project utilizing end-to-end deep learning (ResNet50) for orthodontic analysis, complete with a Streamlit web interface. 
-* **Business Intelligence & Data Engineering:** Experienced in designing ETL processes, managing database views, and creating interactive Power BI dashboards to drive business insights.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rojinkoc-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/rojinkoc)
+[![Email](https://img.shields.io/badge/Email-rojinin.koc%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:rojinin.koc@gmail.com)
 
 ---
 
-## 🧠 Technical Skills
+## 🚀 Featured projects
 
-| **Category**                | **Tools & Technologies** |
-|---------------------------|----------------------------|
-| **Programming**           | Python, SQL (T-SQL, MySQL, Oracle, SQLite), JavaScript, C# |
-| **Machine Learning & AI** | TensorFlow, Scikit-learn, Pandas, NumPy, ResNet50 |
-| **Data & BI**             | Power BI, Tableau, Excel, Matplotlib, Seaborn, Plotly |
-| **Web & App Dev**         | Streamlit, React.js, HTML, CSS, Shopify (Liquid) |
-| **Tools & Version Control**| Git, GitHub, Jupyter Notebook, Agile/Scrum |
+| Project | What it does | Stack |
+|---|---|---|
+| 🦷 **[OrthoAI](https://github.com/RojinKoc/OrthoAI)** · *senior project* | Multi-task ResNet50 that predicts skeletal class and sex from cephalometric X-rays, benchmarked against VGG16 and ResNet110 with 5-fold CV. Comes with a role-based Streamlit clinic app that turns predictions into literature-based treatment suggestions. | PyTorch · Streamlit · SQLite |
+| 📧 **[SMS Spam Detection](https://github.com/RojinKoc/Spam_Mail_Tespiti)** | NLP pipeline (lemmatization + TF-IDF) comparing Naive Bayes and Logistic Regression. **97.2% accuracy**, with an analysis of spam recall on imbalanced data. | NLTK · scikit-learn |
+| 💎 **[Diamond Price Prediction](https://github.com/RojinKoc/Diamond_Price_Prediction)** | Five regressors compared with 10-fold CV; XGBoost reaches **R² = 0.98**. Packaged as a Tkinter desktop app. | XGBoost · scikit-learn · Tkinter |
+| 📊 **[Online Retail Sales Analysis](https://github.com/RojinKoc/SalesAnalysis)** | EDA of 530K+ transactions: revenue by country and product, monthly trends, top customers, pivot analysis. | pandas · Seaborn |
+| 🧪 **[Machine Learning Notebooks](https://github.com/RojinKoc/machine-learning-notebooks)** | Hands-on implementations of regression, classification, clustering, PCA, NLP sentiment analysis and recommender systems. | scikit-learn |
+| 🛒 **[E-commerce Server in C](https://github.com/RojinKoc/ecommerce-client-server-c)** | Multi-threaded TCP client–server shop with inventory, cart, search and price sorting. | C · Winsock2 |
+
+---
+
+## 🧠 Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,c,js,react,mysql,sqlite,git" alt="Tech stack icons" />
+</p>
+
+| Area | Tools |
+|---|---|
+| **Languages** | Python, SQL (T-SQL, MySQL, Oracle, SQLite), C, JavaScript, C# |
+| **Machine Learning & DL** | PyTorch, TensorFlow, scikit-learn, XGBoost, NLTK |
+| **Data & BI** | pandas, NumPy, Power BI, Tableau, Excel, Matplotlib, Seaborn, Plotly |
+| **Apps & Web** | Streamlit, React, Tkinter, HTML/CSS, Shopify (Liquid) |
+| **Tools** | Git, GitHub, Jupyter, Google Colab, Agile/Scrum |
 
 ---
 
 ## 🎓 Education
-**B.Sc. in Computer Engineering** — Karabük University *(2021–2026)*  
-**Relevant Coursework:** Machine Learning, Algorithms, Data Structures, Database Systems, Statistics, Software Engineering
 
----
-
-## 📬 Let's Connect!
-- **Email:** rojinin.koc@gmail.com  
-- **LinkedIn:** [linkedin.com/in/rojinkoc](https://linkedin.com/in/rojinkoc)  
-- **GitHub:** [github.com/RojinKoc](https://github.com/RojinKoc)
-
----
-
-💡 *Always open to exciting opportunities, research collaborations, and projects in AI, ML, and Data Science.*
+**B.Sc. Computer Engineering**, Karabük University *(2021–2026)*
+Senior project: *Holistic Diagnosis and Decision Support in Orthodontics: A Multi-Task AI System* (supervisor: Prof. Dr. İlhami M. Orak)
+Relevant coursework: Machine Learning, Algorithms, Data Structures, Database Systems, Statistics, Software Engineering
